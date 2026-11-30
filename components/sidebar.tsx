@@ -50,14 +50,14 @@ export function Sidebar() {
       <div className="flex flex-col items-center text-center">
         <Link href="/" className="cursor-pointer">
           <Avatar className="w-24 h-24 mb-4 ring-2 ring-primary hover:ring-primary/70 transition-all cursor-pointer">
-            <AvatarImage src="https://i.imgur.com/wQVOeSB.png" alt="Designer" />
+            <AvatarImage src="/favicon.png" alt="Metawave Studio" />
             <AvatarFallback className="bg-primary text-primary-foreground text-2xl font-bold">MW</AvatarFallback>
           </Avatar>
         </Link>
         <Link href="/" className="cursor-pointer">
           <h1 className="text-2xl font-bold text-foreground mb-1 hover:text-primary transition-colors">Metawave Studio</h1>
         </Link>
-        <p className="text-sm text-muted-foreground mb-2">Onchain Web3 projects with intricate designs. Led by James Marsh.</p>
+        <p className="text-sm text-muted-foreground mb-2">Forward Deployed Engineer & Product Builder shipping AI, spatial, and full-stack systems. Led by James Marsh.</p>
         <Badge 
           variant="secondary"
           className="bg-primary/10 text-primary border border-primary/30 text-xs px-2 py-0.5"

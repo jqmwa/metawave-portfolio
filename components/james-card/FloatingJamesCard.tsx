@@ -362,7 +362,7 @@ export function FloatingJamesCard() {
                           : 'Online'}
                   </span>
                 </div>
-                <p className="text-[11px] text-[#a8a7c0]">Designer & Creative Technologist</p>
+                <p className="text-[11px] text-[#a8a7c0]">Forward Deployed Engineer & Designer</p>
               </div>
             </div>
 
@@ -473,7 +473,7 @@ export function FloatingJamesCard() {
                   <Terminal className="w-4 h-4 text-[#21ba8c] mt-0.5 shrink-0" />
                   <p className="text-xs text-[#a8a7c0] leading-relaxed">
                     Direct neural audio link to <span className="text-white font-medium">James</span>.
-                    Ask about Metawave's projects, spatial 3D interfaces, UX laws, or design philosophy.
+                    Ask about my FDE work, Metawave Studio case studies, spatial 3D interfaces, or design systems.
                   </p>
                 </div>
               </div>
