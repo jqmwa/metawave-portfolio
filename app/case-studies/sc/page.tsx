@@ -411,7 +411,7 @@ export default function SCCaseStudy() {
                   <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                     <div className="aspect-[16/9] overflow-hidden bg-muted">
                       <img
-                        src="https://i.imgur.com/blWW0jZ.png"
+                        src="/images/portfolio/blWW0jZ.png"
                         alt="Mental Wealth Academy Case Study"
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />
@@ -430,7 +430,7 @@ export default function SCCaseStudy() {
                   <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                     <div className="aspect-[16/9] overflow-hidden bg-muted">
                       <img
-                        src="https://i.imgur.com/Td382hF.png"
+                        src="/images/portfolio/Td382hF.png"
                         alt="Autocrat"
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />

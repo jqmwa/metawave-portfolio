@@ -22,7 +22,7 @@ export default function MWACaseStudy() {
             {/* Image */}
             <div className="mb-8">
               <img
-                src="https://i.imgur.com/blWW0jZ.png"
+                src="/images/portfolio/blWW0jZ.png"
                 alt="Mental Wealth Academy"
                 className="w-full h-auto rounded-lg"
               />
@@ -56,62 +56,62 @@ export default function MWACaseStudy() {
             {/* Images */}
             <div className="space-y-6 mb-8">
               <img
-                src="https://i.imgur.com/9I1iP8H.jpeg"
+                src="/images/portfolio/9I1iP8H.jpeg"
                 alt="MWA Case Study Image 2"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/u0YYuIh.png"
+                src="/images/portfolio/u0YYuIh.png"
                 alt="MWA Case Study Image 6"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/Ph0hSvt.jpeg"
+                src="/images/portfolio/Ph0hSvt.jpeg"
                 alt="MWA Case Study Image 8"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/dM9e1va.png"
+                src="/images/portfolio/dM9e1va.png"
                 alt="MWA Case Study Image 9"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/Hg9QasA.png"
+                src="/images/portfolio/Hg9QasA.png"
                 alt="MWA Case Study Image 10"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/rfB5sq1.png"
+                src="/images/portfolio/rfB5sq1.png"
                 alt="MWA Case Study Image 11"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/GfAqjIk.png"
+                src="/images/portfolio/GfAqjIk.png"
                 alt="MWA Case Study Image 4"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/Fu2iduQ.jpeg"
+                src="/images/portfolio/Fu2iduQ.jpeg"
                 alt="MWA Case Study Image 5"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/Jjcou09.png"
+                src="/images/portfolio/Jjcou09.png"
                 alt="MWA Case Study Image 12"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/TCjAf8U.png"
+                src="/images/portfolio/TCjAf8U.png"
                 alt="MWA Case Study Image 13"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/IH9hn7a.jpeg"
+                src="/images/portfolio/IH9hn7a.jpeg"
                 alt="MWA Case Study Image 14"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/RAkQwM6.png"
+                src="/images/portfolio/RAkQwM6.png"
                 alt="MWA Case Study Image 15"
                 className="w-full h-auto rounded-lg"
               />
@@ -139,7 +139,7 @@ export default function MWACaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/w3OJfrf.png"
+                      src="/images/portfolio/w3OJfrf.png"
                       alt="LAAVish"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
@@ -159,7 +159,7 @@ export default function MWACaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/B0RpDP9.png"
+                      src="/images/portfolio/B0RpDP9.png"
                       alt="Digicat"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />

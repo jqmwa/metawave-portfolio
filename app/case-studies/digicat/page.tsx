@@ -22,7 +22,7 @@ export default function DigicatCaseStudy() {
             {/* Image */}
             <div className="mb-8">
               <img
-                src="https://i.imgur.com/B0RpDP9.png"
+                src="/images/portfolio/B0RpDP9.png"
                 alt="Digicat"
                 className="w-full h-auto rounded-lg"
               />
@@ -50,42 +50,42 @@ export default function DigicatCaseStudy() {
             {/* Images */}
             <div className="space-y-6 mb-8">
               <img
-                src="https://i.imgur.com/zHyCkdH.jpeg"
+                src="/images/portfolio/zHyCkdH.jpeg"
                 alt="Case Study Image 1"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/htroAyO.png"
+                src="/images/portfolio/htroAyO.png"
                 alt="Case Study Image 2"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/lQBWwjy.png"
+                src="/images/portfolio/lQBWwjy.png"
                 alt="Case Study Image 3"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/J61eepu.png"
+                src="/images/portfolio/J61eepu.png"
                 alt="Case Study Image 4"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/z5JZOkX.png"
+                src="/images/portfolio/z5JZOkX.png"
                 alt="Case Study Image 5"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/uYqGemO.png"
+                src="/images/portfolio/uYqGemO.png"
                 alt="Case Study Image 6"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/hYvP0J6.png"
+                src="/images/portfolio/hYvP0J6.png"
                 alt="Case Study Image 7"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/arXnrnN.png"
+                src="/images/portfolio/arXnrnN.png"
                 alt="Case Study Image 8"
                 className="w-full h-auto rounded-lg"
               />
@@ -115,7 +115,7 @@ export default function DigicatCaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/w3OJfrf.png"
+                      src="/images/portfolio/w3OJfrf.png"
                       alt="LAAVish"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
@@ -135,7 +135,7 @@ export default function DigicatCaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/YrtkD2a.png"
+                      src="/images/portfolio/YrtkD2a.png"
                       alt="Mental Wealth Academy Case Study"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />

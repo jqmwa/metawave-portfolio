@@ -22,7 +22,7 @@ export default function SocialAuditsCaseStudy() {
             {/* Image */}
             <div className="mb-8">
               <img
-                src="https://i.imgur.com/C0CkwDh.png"
+                src="/images/portfolio/C0CkwDh.png"
                 alt="SocialAudits.ai"
                 className="w-full h-auto rounded-lg"
               />
@@ -50,32 +50,32 @@ export default function SocialAuditsCaseStudy() {
             {/* Images */}
             <div className="space-y-6 mb-8">
               <img
-                src="https://i.imgur.com/DVHJEDh.png"
+                src="/images/portfolio/DVHJEDh.png"
                 alt="SocialAudits.ai Case Study Image 1"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/zjg1vao.png"
+                src="/images/portfolio/zjg1vao.png"
                 alt="SocialAudits.ai Case Study Image 2"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/FlLZNtn.png"
+                src="/images/portfolio/FlLZNtn.png"
                 alt="SocialAudits.ai Case Study Image 3"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/dOkHOAt.png"
+                src="/images/portfolio/dOkHOAt.png"
                 alt="SocialAudits.ai Case Study Image 4"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/SdcWwqj.jpeg"
+                src="/images/portfolio/SdcWwqj.jpeg"
                 alt="SocialAudits.ai Case Study Image 5"
                 className="w-full h-auto rounded-lg"
               />
               <img
-                src="https://i.imgur.com/06js1eK.jpeg"
+                src="/images/portfolio/06js1eK.jpeg"
                 alt="SocialAudits.ai Case Study Image 6"
                 className="w-full h-auto rounded-lg"
               />
@@ -105,7 +105,7 @@ export default function SocialAuditsCaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/B0RpDP9.png"
+                      src="/images/portfolio/B0RpDP9.png"
                       alt="Digicat"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
@@ -125,7 +125,7 @@ export default function SocialAuditsCaseStudy() {
                 <Card className="group relative overflow-hidden border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 cursor-pointer">
                   <div className="aspect-[16/9] overflow-hidden bg-muted">
                     <img
-                      src="https://i.imgur.com/YrtkD2a.png"
+                      src="/images/portfolio/YrtkD2a.png"
                       alt="Mental Wealth Academy Case Study"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
